@@ -1,7 +1,7 @@
 # Lab 9: Loops, Largest and Smallest Values
 
 ## Course Section
-- Section: W198
+- Section: CIS-165-W198
 
 ## Plan (Before Coding)
 - **Inputs / Starting Data:** Read a sequence of integers from standard input (`cin`) until the sentinel value `-99` is entered.
